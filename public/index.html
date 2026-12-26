@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>California Victory Tour Spinner</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='44' fill='%23d9482b'/><circle cx='50' cy='50' r='14' fill='white'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=3">
+</head>
+<body data-place="sf">
+<svg class="trail trail-left" viewBox="0 0 120 500" aria-hidden="true"><path class="route" d="M20 10 C110 80 0 160 60 240 S110 380 50 455"/><path class="x" d="M38 462l22 22M60 462l-22 22"/></svg>
+<svg class="trail trail-right" viewBox="0 0 120 500" aria-hidden="true"><path class="route" d="M90 20 C0 90 130 180 55 270 S20 400 75 455"/><path class="x" d="M64 462l22 22M86 462l-22 22"/></svg>
+<main>
+  <header>
+    <p class="kicker">Winter Break 2026 Adventure Picker</p>
+    <h1>California Victory Tour Spinner</h1>
+    <p id="tagline">Fog, hills and golden gates. Where to?</p>
+  </header>
+
+  <div class="layout">
+  <figure class="map map-ca">
+    <svg viewBox="-20 -15 290 320" role="img" aria-label="Map of California with a dotted route from San Francisco to Truckee">
+      <path class="land" d="M7,3 107,3 107,93 170,149 235,213 241,229 247,234 240,240 238,245 238,256 233,261 234,270 238,272 239,276 238,280 176,287 175,283 173,283 171,269 160,257 151,250 145,251 142,242 136,243 128,240 118,231 96,230 92,226 92,209 87,207 86,200 78,193 72,183 63,174 60,166 64,163 63,155 57,154 50,147 47,130 50,129 51,135 59,139 49,124 53,122 52,120 48,120 49,127 47,128 39,122 36,123 37,115 18,94 15,68 3,55 2,50 9,32 8,29 10,20 8,11 6,10 7,3Z"/>
+      <path class="route" d="M50 130 C62 108 76 130 84 108 S88 82 103 83"/>
+      <g class="pin pin-sf"><circle cx="50" cy="130" r="7"/><text x="42" y="150" text-anchor="end">SF</text></g>
+      <g class="pin pin-truckee"><circle cx="103" cy="83" r="7"/><text x="114" y="80">Truckee</text></g>
+      <g class="compass" transform="translate(205 55)">
+        <circle r="26"/><path d="M0-24L6 0 0 24-6 0Z"/><path d="M-24 0L0-5 24 0 0 5Z"/><text y="-32" text-anchor="middle">N</text>
+      </g>
+    </svg>
+  </figure>
+  <div class="center">
+  <div class="toggle" role="group" aria-label="Choose a place">
+    <button type="button" data-place="sf" aria-pressed="true">SF</button>
+    <button type="button" data-place="truckee" aria-pressed="false">Truckee</button>
+  </div>
+
+  <div class="wheel-wrap">
+    <div id="pointer" aria-hidden="true"></div>
+    <button type="button" id="wheel-button" aria-label="Spin the wheel">
+      <svg id="wheel" viewBox="-210 -210 420 420" aria-hidden="true"></svg>
+      <span class="hub">SPIN</span>
+    </button>
+  </div>
+
+  <section id="result" aria-live="polite">
+    <h2 id="result-title">Spin! Da! Wheel!</h2>
+    <p id="result-note"></p>
+  </section>
+  </div>
+  <figure class="map map-lake">
+    <svg viewBox="0 0 300 220" role="img" aria-label="Cartoon treasure map of Donner Lake with an X at the east end">
+      <path class="water" d="M18 126 C22 108 44 108 62 102 C88 92 104 80 134 82 C160 83 170 72 196 70 C222 66 236 80 258 82 C280 86 286 104 274 116 C264 126 270 138 250 142 C228 147 214 134 192 138 C166 142 152 152 122 147 C96 143 80 147 56 141 C38 138 16 140 18 126Z"/>
+      <path class="wave" d="M70 122q8-7 16 0t16 0M150 106q8-7 16 0t16 0M196 120q8-7 16 0t16 0"/>
+      <path class="route" d="M30 196 C70 160 100 204 140 180 S190 150 230 176 S270 170 260 148"/>
+      <path class="x" d="M250 126l18 18M268 126l-18 18"/>
+      <g class="trees"><path d="M40 70l12-28 12 28zM62 76l10-22 10 22zM214 52l11-26 11 26zM110 196l10-22 10 22z"/></g>
+      <text x="150" y="42" text-anchor="middle">Donner Lake</text>
+    </svg>
+  </figure>
+  </div>
+</main>
+
+<!-- San Francisco skyline -->
+<svg class="scene scene-sf" viewBox="0 0 1200 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+  <circle cx="600" cy="90" r="55" fill="#ffd27a"/>
+  <path d="M0 230 Q150 150 320 225 T700 215 T1200 190 V300 H0Z" fill="#8fb7a8"/>
+  <!-- Golden Gate -->
+  <g stroke="#d9482b" fill="none" stroke-linecap="round">
+    <path d="M20 225 Q75 190 110 70 Q220 250 330 70 Q370 190 440 225" stroke-width="5"/>
+    <path d="M110 70V270M330 70V270" stroke-width="14"/>
+    <path d="M100 110H120M100 160H120M320 110H340M320 160H340" stroke-width="6"/>
+    <path d="M160 140V225M220 162V225M280 140V225M65 160V225M375 160V225" stroke-width="2"/>
+    <path d="M0 228H450" stroke-width="10"/>
+  </g>
+  <!-- Painted Ladies -->
+  <g stroke="#4a3b52" stroke-width="2">
+    <path d="M520 275V195l30-35 30 35v80z" fill="#f4a6a0"/>
+    <path d="M580 275V190l30-35 30 35v85z" fill="#a8d5d1"/>
+    <path d="M640 275V195l30-35 30 35v80z" fill="#f9e0a2"/>
+    <path d="M700 275V190l30-35 30 35v85z" fill="#c9b6e4"/>
+    <path d="M538 210h24v26h-24zM598 205h24v26h-24zM658 210h24v26h-24zM718 205h24v26h-24z" fill="#fffaf0"/>
+  </g>
+  <!-- Transamerica Pyramid and Coit Tower -->
+  <path d="M860 270L895 40 930 270Z" fill="#fff4e6" stroke="#4a3b52" stroke-width="2"/>
+  <path d="M960 260 Q1040 180 1130 260Z" fill="#5f9484"/>
+  <path d="M1027 222V120h36v102zM1022 120h46v-18h-46z" fill="#fff4e6" stroke="#4a3b52" stroke-width="2"/>
+  <path d="M0 262 q50 -16 100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 V300H0Z" fill="#2f7f93"/>
+</svg>
+
+<!-- Tahoe and Truckee -->
+<svg class="scene scene-truckee" viewBox="0 0 1200 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+  <circle cx="600" cy="80" r="45" fill="#ffc98b"/>
+  <path d="M0 230L180 60 330 200 470 90 640 230 820 50 1010 210 1100 130 1200 210V300H0Z" fill="#7f93ad"/>
+  <path d="M180 60l-45 43 25-8 18 14 20-15 27 9zM470 90l-35 36 22-8 15 12 18-13 18 6zM820 50l-48 43 28-9 20 15 22-17 27 10z" fill="#fff"/>
+  <path d="M0 225H1200V300H0Z" fill="#14a3b8"/>
+  <path d="M60 250h120M300 275h150M760 255h130M980 280h110" stroke="#a5ecea" stroke-width="4" stroke-linecap="round"/>
+  <!-- Fannette Island tea house -->
+  <path d="M520 262q55-55 130 0z" fill="#6d6a75"/>
+  <path d="M575 232v-18h24v18zM571 214l16-12 16 12z" fill="#e9dcc3"/>
+  <!-- Truckee clock tower -->
+  <g stroke="#3b2f3f" stroke-width="2">
+    <path d="M870 268V170h44v98z" fill="#b5533c"/>
+    <path d="M864 170l28-34 28 34z" fill="#2e5d4b"/>
+    <circle cx="892" cy="190" r="12" fill="#fffaf0"/>
+    <path d="M892 182v8h6" fill="none"/>
+  </g>
+  <!-- Pines -->
+  <defs><path id="pine" d="M0 0L-24 42H-12L-32 78H-16L-38 118H38L16 78H32L12 42H24Z"/></defs>
+  <g fill="#1f5c49">
+    <use href="#pine" transform="translate(60 150)"/><use href="#pine" transform="translate(120 185) scale(.8)"/>
+    <use href="#pine" transform="translate(310 190) scale(.75)"/><use href="#pine" transform="translate(1070 160)"/>
+    <use href="#pine" transform="translate(1140 145) scale(1.15)"/><use href="#pine" transform="translate(1000 195) scale(.7)"/>
+  </g>
+</svg>
+
+<script src="app.js?v=3"></script>
+</body>
+</html>
