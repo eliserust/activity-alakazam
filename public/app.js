@@ -16,7 +16,7 @@ const PLACES = {
 const $ = (id) => document.getElementById(id);
 const wheel = $("wheel"), button = $("wheel-button"), pointer = $("pointer");
 const toggles = [...document.querySelectorAll(".toggle button")];
-let activities, place = "sf", rotation = 0, spinning = false, items = [];
+let activities, place = "truckee", rotation = 0, spinning = false, items = [];
 
 const point = (deg, r) => {
   const rad = ((deg - 90) * Math.PI) / 180;
