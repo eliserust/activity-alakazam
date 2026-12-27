@@ -32,6 +32,9 @@ button:focus-visible, input:focus-visible { outline:3px dashed var(--ink); outli
 #result h2 { margin:0; font-family:Shrikhand, Georgia, serif; font-weight:400; color:var(--accent2); font-size:1.5rem; }
 #result p { margin:6px 0 0; }
 #result p:empty { display:none; }
+#result #result-points { display:inline-block; margin:8px 0 2px; padding:3px 14px; border-radius:99px;
+  background:var(--accent); color:#fff; font-weight:700; letter-spacing:.03em; }
+#result #result-points:empty { display:none; }
 #result.win { animation:pop .5s ease; }
 @keyframes pop { 50% { transform:scale(1.07) rotate(-1deg); } }
 .scene { display:block; width:100%; height:clamp(150px,25vw,480px); }

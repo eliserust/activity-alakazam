@@ -30,7 +30,8 @@ Later, after any change, just run `python3 deploy.py`.
 ## Make it yours
 
 - **Activities:** edit `public/activities.json`. `label` goes on the wheel
-  (20 characters max); `title` and `note` show after the spin.
+  (20 characters max); `title`, `note` and `points` (a whole number, optional)
+  show after the spin.
 - **Spin length:** `SPIN_MS` at the top of `public/app.js` (7000 = 7 seconds).
 - **Colors:** wheel colors are in `public/app.js`, page colors in `public/style.css`.
 

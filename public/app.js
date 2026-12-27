@@ -55,6 +55,7 @@ function draw() {
 function reset() {
   $("result-title").textContent = "Spin! Da! Wheel!";
   $("result-note").textContent = "";
+  $("result-points").textContent = "";
 }
 
 function spin() {
@@ -64,6 +65,7 @@ function spin() {
   $("result").classList.remove("win");
   $("result-title").textContent = "Spinning…";
   $("result-note").textContent = "Drumroll, please.";
+  $("result-points").textContent = "";
 
   // Pick the winner first, then animate the wheel so it stops there.
   const winner = Math.floor(Math.random() * items.length);
@@ -94,6 +96,7 @@ function finish(item) {
   [button, ...toggles].forEach((b) => (b.disabled = false));
   $("result-title").textContent = item.title;
   $("result-note").textContent = item.note;
+  $("result-points").textContent = Number.isFinite(item.points) ? `+${item.points} points` : "";
   $("result").classList.add("win");
   $("result").scrollIntoView({ behavior: "smooth", block: "nearest" });
   if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;

@@ -3,154 +3,184 @@
     {
       "label": "Golden Gate walk",
       "title": "Walk across the Golden Gate Bridge",
-      "note": "(And don’t jump in)"
+      "note": "(And don’t jump in)",
+      "points": 10
     },
     {
       "label": "Bike to Stinson",
       "title": "Take two of biking 45 miles to Stinson Beach",
-      "note": "This is our year babyyy my calves are ready"
+      "note": "This is our year babyyy my calves are ready",
+      "points": 40
     },
     {
       "label": "SF gardens",
       "title": "Wander through the Arboretum and the National Botanical Garden",
-      "note": "Road to 30,000 steps starts now"
+      "note": "Road to 30,000 steps starts now",
+      "points": 10
     },
     {
       "label": "Exploratorium",
       "title": "Year Three of the Exploratorium",
-      "note": "The chair awaits. Time to get spinny."
+      "note": "The chair awaits. Time to get spinny.",
+      "points": 15
     },
     {
       "label": "La Taqueria",
       "title": "Get La Taqueria Burrito at long last",
-      "note": "Look out San Pancho"
+      "note": "Look out San Pancho",
+      "points": 15
     },
     {
       "label": "Movement Presidio",
       "title": "Climb at Movement Presidio",
-      "note": "Time to mog some 11bs"
+      "note": "Time to mog some 11bs",
+      "points": 15
     },
     {
       "label": "Lyon Steps",
       "title": "Stair workout on Lyon’s Steps",
-      "note": "Trust I've been on the stair stepper every week preparing for this."
+      "note": "Trust I've been on the stair stepper every week preparing for this.",
+      "points": 20
     },
     {
       "label": "Dolores Park!",
       "title": "Picnic w/baguette, cheese, and fruit in Dolores Park",
-      "note": "Running it back Amsterdam Style"
+      "note": "Running it back Amsterdam Style",
+      "points": 15
     },
     {
       "label": "Roller skating",
       "title": "Go roller-skating at SF institution: Church of Eight Wheels",
-      "note": ""
+      "note": "",
+      "points": 20
     },
     {
       "label": "Golden Gate yog",
       "title": "Go for a run through Golden Gate Park together",
-      "note": "This is my knee's superbowl"
+      "note": "This is my knee's superbowl",
+      "points": 25
     },
     {
       "label": "Fillmore Street",
       "title": "Walk around Fillmore Street",
-      "note": "Get a new book, maybe some spices, and definitely one of those incredible lox bagels."
+      "note": "Get a new book, maybe some spices, and definitely one of those incredible lox bagels.",
+      "points": 10
     },
     {
       "label": "Poke for parents",
       "title": "Make poke bowls for our parents!",
-      "note": "Ain't nobody make salmon like we make salmon"
+      "note": "Ain't nobody make salmon like we make salmon",
+      "points": 25
     },
     {
       "label": "Dandelion Chocolate",
       "title": "Check out Dandelion Chocolate",
-      "note": "Comes highly recommended by Krista."
+      "note": "Comes highly recommended by Krista.",
+      "points": 10
     },
     {
       "label": "ICLR center",
       "title": "Go see the Moscone Center",
-      "note": "Gotta figure out how to sneak in April 23rd"
+      "note": "Gotta figure out how to sneak in April 23rd",
+      "points": 10
     },
     {
       "label": "Cal Academy",
       "title": "California Academy of Sciences",
-      "note": "Meet you in the earthquake simulator?"
+      "note": "Meet you in the earthquake simulator?",
+      "points": 15
     },
     {
       "label": "Arcade",
       "title": "Find a local arcade, wreak havoc",
-      "note": ""
+      "note": "I. Love. Air Hockey.",
+      "points": 10
     }
   ],
   "truckee": [
     {
       "label": "Gingerbread house",
       "title": "Build a gingerbread house replica of the Willard Hotel",
-      "note": "Winners of Best Decorated Cookies make a return"
+      "note": "Winners of Best Decorated Cookies make a return",
+      "points": 25
     },
     {
       "label": "Sled ramp",
       "title": "Build a ramp in the backyard and go sledding off of it",
-      "note": "Maybe throw some tricks?"
+      "note": "Maybe throw some tricks?",
+      "points": 30
     },
     {
       "label": "XC ski 30 miles",
       "title": "Cross-country ski 30 miles total",
-      "note": "Training for the Birkie 2028"
+      "note": "Training for the Birkie 2028",
+      "points": 40
     },
     {
       "label": "Train track sunset",
       "title": "Watch the sunset from the train tracks",
-      "note": "Good grafitti spot too if you wanna get weird"
+      "note": "Good grafitti spot too if you wanna get weird",
+      "points": 10
     },
     {
       "label": "Polar Plunge",
       "title": "Polar Plunge in Donner Lake",
-      "note": "Gotta put my big girl pants on for this one"
+      "note": "Gotta put my big girl pants on for this one",
+      "points": 50
     },
     {
-      "label": "Lake campfire",
-      "title": "Campfire on Donner Lake",
-      "note": "And eat the individual parts of smores separately lol"
+      "label": "Make s'mores",
+      "title": "Make s'mores either over a bonfire or open stove",
+      "note": "And eat the individual parts of smores separately lol",
+      "points": 15
     },
     {
-      "label": "T’s burrito",
-      "title": "Go get a T’s burrito from Incline Village",
-      "note": "It's no La Taq but it'll do"
+      "label": "Climb and Sauna",
+      "title": "Climb and Sauna at the Truckee gym!",
+      "note": "Like the Scandanavians do",
+      "points": 10
     },
     {
-      "label": "Dame la gasolina",
-      "title": "Spend $6+/gal on gas",
-      "note": "(Tears)"
+      "label": "Ski behind the ca",
+      "title": "Get towed behind a car on skis and ride freeee baby",
+      "note": "Live Free or Die makes its way West",
+      "points": 35
     },
     {
-      "label": "5 card games",
-      "title": "Play at least 5 games of cards",
-      "note": "And learn at least 1 new game!"
+      "label": "Card games",
+      "title": "Play at least 10 games of cards",
+      "note": "And learn at least 1 new game!",
+      "points": 10
     },
     {
       "label": "Snowman",
       "title": "Build a snowman in the backyard",
-      "note": "Bonus points if s/he's taller than me (6'1)"
+      "note": "Bonus points if s/he's taller than me (6'1)",
+      "points": 10
     },
     {
       "label": "Icicles",
       "title": "Break icicles off the roof",
-      "note": "Nature's piñata"
+      "note": "Nature's piñata",
+      "points": 5
     },
     {
       "label": "Almond Cloud cookies",
       "title": "Make almond cloud cookies for the family",
-      "note": "God I can't wait"
+      "note": "God I can't wait",
+      "points": 20
     },
     {
       "label": "Puzzle",
       "title": "Do a puzzle together!",
-      "note": "Save for a snow day"
+      "note": "Save for a snow day",
+      "points": 15
     },
     {
       "label": "Poke for parents",
       "title": "Make poke bowls for our parents!",
-      "note": "Ain't nobody make salmon like we make salmon"
+      "note": "Ain't nobody make salmon like we make salmon",
+      "points": 25
     }
   ]
 }

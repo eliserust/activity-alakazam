@@ -17,6 +17,8 @@ for place in ("sf", "truckee"):
         missing = [k for k in ("label", "title") if not item.get(k)]
         if missing:
             problems.append(f"{place} #{n}: missing {', '.join(missing)}")
+        elif "points" in item and not (isinstance(item["points"], int) and item["points"] >= 0):
+            problems.append(f"{place} #{n}: points must be a whole number, 0 or more")
         elif len(item["label"]) > 20:
             problems.append(f"{place} #{n}: label over 20 characters won't fit the wheel")
     if len(items) < 2:
